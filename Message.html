@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message | A World of Vision</title>
+    <style>
+        /* Reset and layout */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(270deg, #0f2027, #203a43, #2c5364);
+            background-size: 600% 600%;
+            animation: gradientShift 12s ease infinite;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* Floating circles for animation background */
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.08);
+            animation: float 8s infinite ease-in-out;
+        }
+
+        .circle:nth-child(1) { width: 120px; height: 120px; top: 15%; left: 10%; animation-delay: 0s; }
+        .circle:nth-child(2) { width: 80px; height: 80px; top: 70%; left: 20%; animation-delay: 2s; }
+        .circle:nth-child(3) { width: 140px; height: 140px; top: 30%; right: 10%; animation-delay: 4s; }
+        .circle:nth-child(4) { width: 100px; height: 100px; bottom: 10%; right: 25%; animation-delay: 6s; }
+
+        /* Headings */
+        h1 {
+            font-size: 3.2em;
+            color: #00d4ff;
+            text-shadow: 0 0 25px rgba(0, 212, 255, 0.6);
+            letter-spacing: 2px;
+            animation: fadeDown 1.5s ease forwards;
+            opacity: 0;
+        }
+
+        h2 {
+            margin-top: 15px;
+            font-size: 1.6em;
+            font-weight: 400;
+            color: #ffebcd;
+            font-style: italic;
+            letter-spacing: 1px;
+            animation: fadeUp 2s ease forwards 0.4s;
+            opacity: 0;
+        }
+
+        h3 {
+            margin-top: 25px;
+            font-size: 1.4em;
+            color: #ffd700;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.8);
+            animation: zoomIn 2s ease forwards 0.8s;
+            opacity: 0;
+        }
+
+        /* Glowing divider line */
+        .line {
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #00d4ff, #ffd700);
+            border-radius: 2px;
+            margin: 25px auto;
+            box-shadow: 0 0 15px rgba(255,255,255,0.3);
+            animation: expandLine 2s ease forwards 0.8s;
+        }
+
+        /* Paragraph for emotion */
+        p {
+            max-width: 700px;
+            margin-top: 25px;
+            color: #e0e0e0;
+            font-size: 1.1em;
+            line-height: 1.7;
+            opacity: 0;
+            transform: translateY(40px);
+            animation: fadeUp 2.5s ease forwards 1.2s;
+        }
+
+        /* Floating animated button */
+        .btn {
+            margin-top: 40px;
+            padding: 14px 38px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 40px;
+            background: linear-gradient(90deg, #00d4ff, #0072ff);
+            color: #fff;
+            font-weight: 600;
+            letter-spacing: 1px;
+            cursor: pointer;
+            box-shadow: 0 0 20px rgba(0,212,255,0.6);
+            transition: all 0.4s ease;
+        }
+
+        .btn:hover {
+            background: linear-gradient(90deg, #0072ff, #00d4ff);
+            transform: scale(1.1);
+            box-shadow: 0 0 30px rgba(0,212,255,0.8);
+        }
+
+        /* Keyframes for movement and transitions */
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes fadeDown {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes zoomIn {
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes expandLine {
+            to { width: 150px; opacity: 1; }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) scale(1); opacity: 0.4; }
+            50% { transform: translateY(-20px) scale(1.1); opacity: 0.8; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating animation circles -->
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+
+    <!-- Page content -->
+    <h1>Let's Create Something Meaningful Together</h1>
+    <div class="line"></div>
+    <h2>Every Great Project Begins with a Simple Hello</h2>
+    <h3>Dream • Design • Deliver</h3>
+
+    <p>
+        Collaboration sparks innovation.  
+        We believe in blending creativity and technology  
+        to turn bold ideas into unforgettable realities.  
+        Your vision deserves to shine — let’s make it happen together.
+    </p>
+
+    <button class="btn" onclick="window.location.href='home.html'">Say Hello ✉</button>
+</body>
+</html>

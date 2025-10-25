@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | A World of Vision</title>
+    <style>
+        /* Reset defaults */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Animated gradient background */
+        body {
+            height: 100vh;
+            background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #000000);
+            background-size: 400% 400%;
+            animation: gradientShift 12s ease infinite;
+            color: #fff;
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+            transition: background 1s ease;
+        }
+
+        /* Heading styles */
+        h1 {
+            font-size: 3em;
+            color: #ff6347;
+            text-shadow: 0 0 15px rgba(255, 99, 71, 0.7), 0 0 30px rgba(255, 99, 71, 0.4);
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            opacity: 0;
+            transform: translateY(-40px);
+            animation: fadeDown 2s ease forwards;
+        }
+
+        h2 {
+            font-size: 1.6em;
+            color: #d4e157;
+            font-style: italic;
+            opacity: 0;
+            transform: translateY(40px);
+            animation: fadeUp 2s ease forwards 0.5s;
+        }
+
+        /* Decorative glowing line */
+        .line {
+            width: 0;
+            height: 3px;
+            margin: 25px auto;
+            background: linear-gradient(90deg, #ff6347, #d4e157);
+            border-radius: 2px;
+            animation: expandLine 2s ease forwards 1s;
+            box-shadow: 0 0 10px rgba(255,255,255,0.3);
+        }
+
+        /* About paragraph */
+        p {
+            max-width: 700px;
+            margin: 25px auto;
+            line-height: 1.8;
+            color: #e0e0e0;
+            font-size: 1.1em;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 2s ease forwards 1.5s;
+            transition: color 0.6s ease;
+        }
+
+        p:hover {
+            color: #ffffff;
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+        }
+
+        /* Glowing button */
+        .btn {
+            margin-top: 40px;
+            padding: 12px 32px;
+            font-size: 1.1em;
+            font-weight: 600;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            color: #000;
+            background: linear-gradient(90deg, #d4e157, #ff6347);
+            box-shadow: 0 0 15px rgba(255,99,71,0.5);
+            transition: all 0.5s ease;
+        }
+
+        .btn:hover {
+            background: linear-gradient(90deg, #ff6347, #d4e157);
+            color: #fff;
+            transform: scale(1.1);
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+        }
+
+        /* Keyframe animations */
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes fadeDown {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes expandLine {
+            to { width: 150px; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Creating with Purpose</h1>
+    <div class="line"></div>
+    <h2>Dreaming without Limits</h2>
+
+    <p>
+        At <strong>A World of Vision</strong>, we believe in the power of imagination and innovation.  
+        Every idea begins as a spark — and with passion, creativity, and purpose,  
+        we turn that spark into something extraordinary.  
+        Our goal is simple: to inspire minds and shape a future where technology meets art.
+    </p>
+
+    <button class="btn" onclick="window.location.href='home.html'">Back to Home</button>
+</body>
+</html>
